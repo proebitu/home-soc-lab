@@ -20,6 +20,9 @@ Splunk Enterprise
 - Schedule: every 5 minutes, looking back 10 minutes
 - Severity: Medium
 - First firing: December 24, 2026, 10:25 PM CST, on controlled test activity
+- ## Screenshots
+- Both detections firing, December 24, 2026:
+
 
 Triage note: On December 24, 2026, this alert fired at 10:25 PM after six failed logon attempts (EventCode 4625) against one account inside ten minutes, produced in testing with the runas command. Reviewing the events in Splunk, every failure came from the local workstation, in a tight window, with no successful logon for the target account in between. In production, the checks are whether the account owner recognises the attempts, whether any attempt eventually succeeded, and whether the same source is failing against other accounts. Verdict on this firing: expected test activity; the detection worked as designed.
 
